@@ -1,0 +1,452 @@
+/* =========================
+   GENERAL RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:
+    "Inter",
+    -apple-system,
+    sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* =========================
+   HEADER
+========================= */
+header {
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  background: #f4dfc0;
+  z-index: 1000;
+
+  .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+.logo {
+  span {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #b09e99;
+  }
+}
+
+.menu {
+  a {
+    position: relative;
+    text-decoration: none;
+    color: #666;
+    margin-left: 20px;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+
+    .menu a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0%;
+      height: 2px;
+      background-color: #64b6ac;
+      transition: width 0.3s ease;
+    }
+
+    &:hover {
+      color: #000;
+    }
+
+    .menu a:hover::after {
+      width: 100%;
+    }
+  }
+}
+
+/* =========================
+   SECTIONS
+========================= */
+section {
+  min-height: 100vh;
+  padding: 80px 0;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 50px;
+
+  h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+  padding: 120px 0;
+
+  h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    color: #b09e99;
+  }
+
+  h3 {
+    font-weight: 500;
+    color: #666;
+    font-size: 25px;
+  }
+
+  p {
+    padding-right: 200px;
+    margin-top: 15px;
+  }
+}
+
+/* =========================
+   ABOUT
+========================= */
+.about {
+  .about-us-img {
+    height: 400px;
+    width: 448px;
+  }
+
+  .row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+  }
+
+  .container {
+    .row {
+      .column {
+        .text-container {
+          .text {
+            margin-top: 15px;
+          }
+        }
+      }
+    }
+  }
+}
+
+/* =========================
+   GLOBAL GRID
+========================= */
+.row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+/* =========================
+   SKILLS
+========================= */
+#skills {
+  background-color: #64b6ac;
+
+  .skill-card {
+    padding: 30px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background-color: #c0fbfd;
+    border: none;
+  }
+
+  .level {
+    background: #eee;
+    height: 8px;
+    border-radius: 4px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+
+    div {
+      background: #000;
+      height: 100%;
+      border-radius: 4px;
+    }
+  }
+
+  .icon-wrapper {
+    text-align: center;
+    padding: 20px;
+  }
+
+  .image-icon {
+    height: 100px;
+    width: 100px;
+  }
+}
+
+/* =========================
+   CARD GRID
+========================= */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+/* =========================
+   PROJECTS
+========================= */
+#projects {
+  background-color: #f4dfc0;
+
+  .card {
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+    padding: 20px;
+    background-color: #ffffff;
+
+    .image {
+      height: 200px;
+      overflow: hidden;
+      background: #e0e0e0;
+      border-radius: 4px;
+      margin-bottom: 15px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+
+  .proj-images {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+}
+
+/* =========================
+   EXPERIENCE
+========================= */
+#experience {
+  background-color: #64b6ac;
+
+  .card {
+    background-color: #ffffff;
+  }
+}
+
+/* =========================
+   EDUCATION
+========================= */
+#education {
+  background-color: #f4dfc0;
+
+  .card {
+    background-color: #ffffff;
+  }
+
+  .icon-wrapper {
+    text-align: center;
+  }
+}
+
+/* =========================
+   CONTACT
+========================= */
+#contact {
+  background-color: #c0fbfd;
+
+  input,
+  textarea {
+    transition:
+      border-color 0.3s ease,
+      box-shadow 0.3s ease;
+  }
+
+  input:focus,
+  textarea:focus {
+    outline: none;
+    border-color: #64b6ac;
+    box-shadow: 0 0 0 3px rgba(100, 182, 172, 0.2);
+  }
+
+  .contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .name {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+
+  .name {
+    display: flex;
+    gap: 20px;
+  }
+
+  .name .field {
+    flex: 1;
+  }
+
+  .field {
+    margin-bottom: 15px;
+  }
+
+  input,
+  textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-top: 5px;
+  }
+}
+
+.card {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  overflow: hidden;
+  padding: 20px;
+}
+
+/* =========================
+   CV (UNCHANGED)
+========================= */
+.cv {
+  background-color: #64b6ac50;
+  padding: 60px 0;
+
+  .container {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+    button {
+      background-color: #64b6ac;
+      color: #ffffff;
+    }
+  }
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+  background-color: #f4dfc0;
+  padding: 30px 0;
+  margin: 0;
+  border-top: none;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #999;
+}
+
+/* =========================
+   BUTTON
+========================= */
+button {
+  background: #1a1a1a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+  margin-top: 10px;
+}
+
+/* =========================
+   HEIGHT OVERRIDES
+========================= */
+#home,
+#about,
+#skills,
+#projects,
+#experience,
+#education,
+#contact {
+  min-height: 100vh;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 0;
+}
+
+.cv,
+.footer {
+  min-height: auto;
+  padding: 40px 0;
+}
+
+.card {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   HAMBURGER MENU
+========================= */
+
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .menu {
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    background: #f4dfc0;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+  }
+
+  .menu a {
+    margin: 10px 0;
+  }
+
+  .menu.active {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+}
